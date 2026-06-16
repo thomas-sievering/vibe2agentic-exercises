@@ -1,0 +1,10 @@
+{
+  "name": "vibe2agentic-exercises",
+  "version": "1.0.0",
+  "description": "Hands-on scaffold for the Vom Vibe Coding zum Agentic Engineering workshop",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
